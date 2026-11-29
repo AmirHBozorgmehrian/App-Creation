@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:29:02.660Z",
+  "updatedAt": "2026-11-29T14:56:16.074Z",
   "stocks": [
     {
       "insCode": "17617474823279712",
@@ -10300,6 +10300,17 @@
     {
       "insCode": "14035144070182412",
       "symbol": "ريتون",
+      "name": "صندوق س. كالاي پاسارگاد",
+      "lastPrice": 0,
+      "closingPrice": 0,
+      "priceChangePercent": null,
+      "dayMin": null,
+      "dayMax": null,
+      "tradeVolume": 0
+    },
+    {
+      "insCode": "36952679871949516",
+      "symbol": "ريتون2",
       "name": "صندوق س. كالاي پاسارگاد",
       "lastPrice": 0,
       "closingPrice": 0,
@@ -42552,6 +42563,17 @@
     {
       "insCode": "1438514795814416",
       "symbol": "ياقوت",
+      "name": "صندوق س ياقوت آگاه-ثابت",
+      "lastPrice": 0,
+      "closingPrice": 0,
+      "priceChangePercent": null,
+      "dayMin": null,
+      "dayMax": null,
+      "tradeVolume": 0
+    },
+    {
+      "insCode": "29884261753438378",
+      "symbol": "ياقوت2",
       "name": "صندوق س ياقوت آگاه-ثابت",
       "lastPrice": 0,
       "closingPrice": 0,
