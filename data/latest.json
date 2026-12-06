@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:37:48.204Z",
+  "updatedAt": "2026-12-06T15:05:57.312Z",
   "stocks": [
     {
       "insCode": "17617474823279712",
@@ -1423,17 +1423,6 @@
     {
       "insCode": "37072756461465495",
       "symbol": "اراد242",
-      "name": "مرابحه عام دولت242-ش.خ070806",
-      "lastPrice": 0,
-      "closingPrice": 0,
-      "priceChangePercent": null,
-      "dayMin": null,
-      "dayMax": null,
-      "tradeVolume": 0
-    },
-    {
-      "insCode": "25636586157996184",
-      "symbol": "اراد2422",
       "name": "مرابحه عام دولت242-ش.خ070806",
       "lastPrice": 0,
       "closingPrice": 0,
